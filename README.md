@@ -9,9 +9,7 @@
        width="400"/>
 </div>
 
-<p align="left" style="font-size: 40px;">
-  <strong>What I Do</strong>
-</p>
+## What I Do
 
 
 - **AI Engineer & Data Scientist** Building intelligent systems that solve real problems through computer vision, machine learning, and large language models.
@@ -24,9 +22,7 @@
 
 ---
 
-<p align="left" style="font-size: 40px;">
-  <strong>Featured Projects</strong>
-</p>
+## Featured Projects
 
 ### **Movie Recommendation App**
 *Recommendation system using TF-IDF vectorization and cosine similarity*
@@ -67,9 +63,7 @@
 
 ---
 
-<p align="left" style="font-size: 40px;">
-  <strong>Tech Stack</strong>
-</p>
+## Tech Stack
 
 ### **Machine Learning & AI**
 - ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
@@ -109,9 +103,7 @@
 
 ---
 
-<p align="left" style="font-size: 40px;">
-  <strong>GitHub Stats</strong>
-</p>
+## GitHub Stats
 
 <div align="center">
   <a href="https://git.io/streak-stats">
@@ -135,9 +127,7 @@
 
 ---
 
-<p align="left" style="font-size: 40px;">
-  <strong>Contact with me</strong>
-</p>
+## Contact with me
 
 
 I'm always excited to discuss machine learning challenges, collaborate on projects, or share ideas about AI systems in production.
@@ -148,9 +138,7 @@ I'm always excited to discuss machine learning challenges, collaborate on projec
 
 ---
 
-<p align="left" style="font-size: 40px;">
-  <strong>Quick Facts</strong>
-</p>
+## Quick Facts
 
 
 - **Learning**: Transformer architecture internals, advanced RAG techniques, model deployment at scale
@@ -165,5 +153,6 @@ I'm always excited to discuss machine learning challenges, collaborate on projec
   <strong>"The best model is the one deployed in production that solves real problems."</strong>
 </p>
 
-
-*Last updated: 2026*
+<p align="right" style="font-size: 30px;">
+  <strong>Last updated: 2026</strong>
+</p>

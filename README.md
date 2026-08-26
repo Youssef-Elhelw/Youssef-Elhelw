@@ -86,7 +86,14 @@
 - ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)
 - ![NLTK](https://img.shields.io/badge/NLTK-FF6C37?style=flat&logo=nltk&logoColor=white)
 - ![Transformers](https://img.shields.io/badge/Transformers-FF6C37?style=flat&logo=transformers&logoColor=white)
-- ![LangChain](https://img.shields.io/badge/LangChain-FF6C37?style=flat&logo=langchain&logoColor=white)
+
+### **LLMs & Agentic AI**
+- ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+- ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
+- ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+- ![Anthropic](https://img.shields.io/badge/Anthropic%20Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+- ![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat&logo=meta&logoColor=white)
+- ![Chroma](https://img.shields.io/badge/ChromaDB-121212?style=flat&logoColor=white)
 
 ### **Languages & Frameworks**
 - ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -100,30 +107,7 @@
 - ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 - ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
 - ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=Youssef-Elhelw&layout=compact&theme=dark" alt="GitHub Streak" />
-  </a>
-
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Youssef-Elhelw&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-</div>
-
-
-<div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youssef-Elhelw&layout=compact&theme=dark" alt="Top Languages"/>
-</div>
-
-
-</div>
-
-
+- ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 ---
 
